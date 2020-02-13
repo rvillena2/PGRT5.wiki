@@ -4,6 +4,7 @@
 3. [[PRG5_3Rosana]]
 4. [[PRG5_4Rosana]]
 5. [[PRG5_5Rosana]]
+6. [[PRG5_6Rosana]] 
 
 
 ## EJERCICIOS LIBRES
