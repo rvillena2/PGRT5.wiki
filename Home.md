@@ -24,8 +24,9 @@
 4. [[PRG5_4RosanaCadenas]]
 5. [[PRG5_5RosanaCadenas]]
 6. [[PRG5_6RosanaCadenas]]
-7. [[PRG5_8RosanaCadenas]]
-8. [[PRG5_9RosanaCadenas]]
+7. [[PRG5_7RosanaCadenas]]
+8. [[PRG5_8RosanaCadenas]]
+9. [[PRG5_9RosanaCadenas]]
 10. [[PRG5_10RosanaCadenas]]
 11. [[PRG5_11RosanaCadenas]]
 
