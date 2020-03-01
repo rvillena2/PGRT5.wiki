@@ -24,6 +24,7 @@
 4. [[PRG5_4RosanaCadenas]]
 5. [[PRG5_5RosanaCadenas]]
 6. [[PRG5_6RosanaCadenas]]
+7. [[PRG5_8RosanaCadenas]]
 
 [[PGR_MultYSum]]
 [[PRG5_alumno]]
