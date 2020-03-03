@@ -116,7 +116,15 @@ public class alumnos {
 		break;
 		case 3:
 			Collections.sort(alumnos);
-			
+
+/* // Ordenamos la lista.
+        Collections.sort(nombres); 
+         
+        // Imprimimos
+        for (String nombre : nombres) {
+            System.out.println(nombre);
+        }
+		*/	
 		break;
 		
 		}while(seleccion!=5);
